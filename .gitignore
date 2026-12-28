@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.claude/
+
+# Local working files, not part of the tool
+/SPEC.md
+/promo/
